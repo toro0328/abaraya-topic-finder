@@ -9,6 +9,7 @@ on:
     # Daily 09:05 JST: fetch new episodes, audio URLs, and LISTEN chapters.
     - cron: '5 0 * * *'
     # Saturday evening JST: refresh again after the weekly release.
+    # Refresh requested on 2026-12-12 after the release window.
     - cron: '15 12 * * 6'
   workflow_dispatch:
 permissions:
