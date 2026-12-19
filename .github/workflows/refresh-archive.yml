@@ -38,3 +38,5 @@ jobs:
           git add archive.json.gz.b64 archive-refresh-status.txt
           git commit -m 'Refresh podcast archive'
           git push
+
+# Post-release verification 2026-12-19 JST
